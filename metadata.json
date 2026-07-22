@@ -1,0 +1,6 @@
+{
+  "name": "Research Paper Studio",
+  "description": "Automated academic research paper builder with IEEE & multi-format templates, LaTeX & PDF export, citation management, built-in plagiarism checking, Gemini AI co-writer, text-to-speech proofreader, offline sync, real-time collaboration, and compliance logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
